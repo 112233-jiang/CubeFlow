@@ -1,0 +1,16 @@
+{
+  "$schema": "HoneyGUI",
+  "type": "Designer",
+  "version": "1.0.0",
+  "name": "CubeFlow",
+  "appId": "com.example.NewProject",
+  "resolution": "410X502",
+  "cornerRadius": 20,
+  "targetEngine": "honeygui",
+  "aiAssets": true,
+  "minSdk": "API 2: HoneyGUI V1.1.0",
+  "pixelMode": "ARGB8888",
+  "mainHmlFile": "ui/CubeFlowMain.hml",
+  "romfsBaseAddr": "0x704D1000",
+  "created": "2026-12-30T07:14:11.382Z"
+}

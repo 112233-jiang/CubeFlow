@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hml>
+    <meta>
+        <project name="CubeFlow" appId="com.example.NewProject" resolution="410X502" minSdk="API 2: HoneyGUI V1.1.0" pixelMode="ARGB8888" />
+        <author name="CubeFlow" />
+    </meta>
+    <view>
+        <hg_view id="CubeFlowMainView" x="0" y="0" width="410" height="502" backgroundColor="#081713" entry="true" switchInFunctionName="cubeflow_show" zIndex="0">
+        <hg_label id="cv_title" x="22" y="12" width="200" height="26" hAlign="LEFT" vAlign="MID" color="#ECF7F2" text="2D 魔方" fontFile="/font/NotoSansSC-Medium.ttf" fontSize="19" fontType="vector" zIndex="5" />
+        <hg_label id="cv_sub" x="22" y="40" width="250" height="14" hAlign="LEFT" vAlign="MID" color="#88A29A" text="3×3 · 九种转动 · 逐帧旋转动画" fontFile="/font/NotoSansSC-Medium.ttf" fontSize="10.5" fontType="vector" zIndex="5" />
+        <hg_rect id="cv_step_bg" x="296" y="18" width="92" height="26" borderRadius="13" fillColor="#143029" zIndex="4" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_step" x="296" y="18" width="92" height="26" hAlign="CENTER" vAlign="MID" color="#FFC48B" text="步数 0" fontFile="/font/NotoSansSC-Medium.ttf" fontSize="10.5" fontType="vector" zIndex="5" />
+        <hg_rect id="cv_mv0_bg" x="22" y="352" width="55" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv0_lb" x="22" y="352" width="55" height="34" hAlign="CENTER" vAlign="MID" color="#D6E8E1" text="U" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv0_hit" x="22" y="352" width="55" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_u" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_mv1_bg" x="83" y="352" width="55" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv1_lb" x="83" y="352" width="55" height="34" hAlign="CENTER" vAlign="MID" color="#D6E8E1" text="R" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv1_hit" x="83" y="352" width="55" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_r" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_mv2_bg" x="144" y="352" width="55" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv2_lb" x="144" y="352" width="55" height="34" hAlign="CENTER" vAlign="MID" color="#D6E8E1" text="F" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv2_hit" x="144" y="352" width="55" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_f" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_mv3_bg" x="205" y="352" width="55" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv3_lb" x="205" y="352" width="55" height="34" hAlign="CENTER" vAlign="MID" color="#D6E8E1" text="D" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv3_hit" x="205" y="352" width="55" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_d" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_mv4_bg" x="266" y="352" width="55" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv4_lb" x="266" y="352" width="55" height="34" hAlign="CENTER" vAlign="MID" color="#D6E8E1" text="L" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv4_hit" x="266" y="352" width="55" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_l" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_mv5_bg" x="327" y="352" width="55" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv5_lb" x="327" y="352" width="55" height="34" hAlign="CENTER" vAlign="MID" color="#D6E8E1" text="B" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv5_hit" x="327" y="352" width="55" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_b" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_mv6_bg" x="31" y="392" width="112" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv6_lb" x="31" y="392" width="112" height="34" hAlign="CENTER" vAlign="MID" color="#FFC48B" text="M" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv6_hit" x="31" y="392" width="112" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_m" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_mv7_bg" x="149" y="392" width="112" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv7_lb" x="149" y="392" width="112" height="34" hAlign="CENTER" vAlign="MID" color="#FFC48B" text="E" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv7_hit" x="149" y="392" width="112" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_e" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_mv8_bg" x="267" y="392" width="112" height="34" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_mv8_lb" x="267" y="392" width="112" height="34" hAlign="CENTER" vAlign="MID" color="#FFC48B" text="S" fontFile="/font/Inter24pt-SemiBold.ttf" fontSize="14" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_mv8_hit" x="267" y="392" width="112" height="34" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_s" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_dir_bg" x="22" y="434" width="112" height="38" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_dir_lb" x="22" y="434" width="112" height="38" hAlign="CENTER" vAlign="MID" color="#D6E8E1" text="顺时针" fontFile="/font/NotoSansSC-Medium.ttf" fontSize="12.5" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_dir_hit" x="22" y="434" width="112" height="38" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_dir" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_scr_bg" x="142" y="434" width="116" height="38" borderRadius="12" fillColor="#FF9A4D" zIndex="20" useGradient="true" gradientDirection="diagonal_tl_br" gradientStops='[{"position":0,"color":"#FFB565"},{"position":1,"color":"#FF8A3D"}]' strokeWidth="1" strokeColor="#FFD0A0" />
+        <hg_label id="cv_scr_lb" x="142" y="434" width="116" height="38" hAlign="CENTER" vAlign="MID" color="#2A1405" text="打乱" fontFile="/font/NotoSansSC-Medium.ttf" fontSize="11.5" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_scr_hit" x="142" y="434" width="116" height="38" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_scramble" />
+                </event>
+            </events>
+        </hg_rect>
+        <hg_rect id="cv_rst_bg" x="266" y="434" width="116" height="38" borderRadius="12" fillColor="#143029" zIndex="20" strokeWidth="1" strokeColor="#2A4A42" />
+        <hg_label id="cv_rst_lb" x="266" y="434" width="116" height="38" hAlign="CENTER" vAlign="MID" color="#D6E8E1" text="复原" fontFile="/font/NotoSansSC-Medium.ttf" fontSize="11.5" fontType="vector" zIndex="21" />
+        <hg_rect id="cv_rst_hit" x="266" y="434" width="116" height="38" borderRadius="12" fillColor="#000000" opacity="1" zIndex="60">
+            <events>
+                <event type="onClick">
+                    <action type="callFunction" functionName="cubeflow_reset" />
+                </event>
+            </events>
+        </hg_rect>
+        </hg_view>
+    </view>
+</hml>

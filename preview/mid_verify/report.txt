@@ -1,0 +1,73 @@
+start view0 rest: OK (427ms)
+view0 CW  U: OK  frames=12 shapes=[4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3] maxRGBdiff=7 (333ms)
+view0 CW  R: OK  frames=12 shapes=[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1] maxRGBdiff=7 (340ms)
+view0 CW  F: OK  frames=12 shapes=[7, 7, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6] maxRGBdiff=7 (350ms)
+view0 CW  D: OK  frames= 3 shapes=[4, 4, 4] maxRGBdiff=7 (328ms)
+view0 CW  L: OK  frames= 3 shapes=[2, 2, 2] maxRGBdiff=7 (330ms)
+view0 CW  B: OK  frames= 3 shapes=[5, 5, 5] maxRGBdiff=2 (337ms)
+view0 toggle direction -> 逆时针: OK
+view0 CCW U: OK  frames=12 shapes=[3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4] maxRGBdiff=7 (356ms)
+view0 CCW R: OK  frames=12 shapes=[0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2] maxRGBdiff=7 (328ms)
+view0 CCW F: OK  frames=12 shapes=[5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6] maxRGBdiff=6 (322ms)
+view0 CCW D: OK  frames= 3 shapes=[4, 4, 4] maxRGBdiff=2 (336ms)
+view0 CCW L: OK  frames= 3 shapes=[1, 1, 1] maxRGBdiff=7 (341ms)
+view0 CCW B: OK  frames= 3 shapes=[7, 7, 7] maxRGBdiff=7 (342ms)
+right drag -> view1 rest: OK  {'t': ['uuu', 'uuu', 'uuu'], 'r': ['fff', 'fff', 'fff'], 'l': ['lll', 'lll', 'lll']}
+view1 toggle direction -> 顺时针: OK
+view1 CW  U: OK  frames=12 shapes=[3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4] maxRGBdiff=7 (348ms)
+view1 CW  R: OK  frames= 3 shapes=[7, 7, 7] maxRGBdiff=7 (326ms)
+view1 CW  F: OK  frames=12 shapes=[1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] maxRGBdiff=5 (367ms)
+view1 CW  D: OK  frames= 3 shapes=[9, 9, 9] maxRGBdiff=5 (348ms)
+view1 CW  L: OK  frames=12 shapes=[8, 8, 8, 8, 8, 8, 8, 8, 8, 5, 5, 5] maxRGBdiff=7 (358ms)
+view1 CW  B: OK  frames= 3 shapes=[1, 1, 1] maxRGBdiff=7 (346ms)
+view1 toggle direction -> 逆时针: OK
+view1 CCW U: OK  frames=12 shapes=[9, 9, 9, 3, 3, 3, 3, 3, 3, 3, 3, 3] maxRGBdiff=7 (376ms)
+view1 CCW R: OK  frames= 3 shapes=[5, 5, 5] maxRGBdiff=7 (353ms)
+view1 CCW F: OK  frames=12 shapes=[1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] maxRGBdiff=7 (362ms)
+view1 CCW D: OK  frames= 3 shapes=[4, 4, 4] maxRGBdiff=7 (352ms)
+view1 CCW L: OK  frames=12 shapes=[8, 8, 8, 8, 8, 8, 8, 8, 8, 7, 7, 7] maxRGBdiff=7 (328ms)
+view1 CCW B: OK  frames= 3 shapes=[1, 1, 1] maxRGBdiff=5 (331ms)
+right drag -> view2 rest: OK  {'t': ['uuu', 'uuu', 'uuu'], 'r': ['lll', 'lll', 'lll'], 'l': ['bbb', 'bbb', 'bbb']}
+view2 toggle direction -> 顺时针: OK
+view2 CW  U: OK  frames=12 shapes=[9, 9, 9, 3, 3, 3, 3, 3, 3, 3, 3, 3] maxRGBdiff=7 (340ms)
+view2 CW  R: OK  frames= 3 shapes=[1, 1, 1] maxRGBdiff=7 (352ms)
+view2 CW  F: OK  frames= 3 shapes=[7, 7, 7] maxRGBdiff=5 (346ms)
+view2 CW  D: OK  frames= 3 shapes=[9, 9, 9] maxRGBdiff=7 (341ms)
+view2 CW  L: OK  frames=12 shapes=[10, 10, 10, 10, 10, 10, 10, 10, 10, 1, 1, 1] maxRGBdiff=7 (344ms)
+view2 CW  B: OK  frames=12 shapes=[7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8] maxRGBdiff=7 (370ms)
+view2 toggle direction -> 逆时针: OK
+view2 CCW U: OK  frames=12 shapes=[3, 3, 3, 3, 3, 3, 3, 3, 3, 9, 9, 9] maxRGBdiff=7 (340ms)
+view2 CCW R: OK  frames= 3 shapes=[1, 1, 1] maxRGBdiff=7 (336ms)
+view2 CCW F: OK  frames= 3 shapes=[7, 7, 7] maxRGBdiff=7 (337ms)
+view2 CCW D: OK  frames= 3 shapes=[9, 9, 9] maxRGBdiff=5 (346ms)
+view2 CCW L: OK  frames=12 shapes=[10, 10, 10, 10, 10, 10, 10, 10, 10, 1, 1, 1] maxRGBdiff=7 (360ms)
+view2 CCW B: OK  frames=12 shapes=[7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8] maxRGBdiff=5 (353ms)
+right drag -> view3 rest: OK  {'t': ['uuu', 'uuu', 'uuu'], 'r': ['bbb', 'bbb', 'bbb'], 'l': ['rrr', 'rrr', 'rrr']}
+view3 toggle direction -> 顺时针: OK
+view3 CW  U: OK  frames=12 shapes=[3, 3, 3, 3, 3, 3, 3, 3, 3, 9, 9, 9] maxRGBdiff=7 (349ms)
+view3 CW  R: OK  frames=12 shapes=[6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7] maxRGBdiff=7 (362ms)
+view3 CW  F: OK  frames= 3 shapes=[1, 1, 1] maxRGBdiff=7 (351ms)
+view3 CW  D: OK  frames= 3 shapes=[4, 4, 4] maxRGBdiff=2 (329ms)
+view3 CW  L: OK  frames= 3 shapes=[7, 7, 7] maxRGBdiff=7 (333ms)
+view3 CW  B: OK  frames=12 shapes=[2, 2, 2, 10, 10, 10, 10, 10, 10, 10, 10, 10] maxRGBdiff=6 (369ms)
+view3 toggle direction -> 逆时针: OK
+view3 CCW U: OK  frames=12 shapes=[4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3] maxRGBdiff=7 (360ms)
+view3 CCW R: OK  frames=12 shapes=[6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7] maxRGBdiff=7 (344ms)
+view3 CCW F: OK  frames= 3 shapes=[2, 2, 2] maxRGBdiff=2 (330ms)
+view3 CCW D: OK  frames= 3 shapes=[9, 9, 9] maxRGBdiff=7 (364ms)
+view3 CCW L: OK  frames= 3 shapes=[7, 7, 7] maxRGBdiff=7 (336ms)
+view3 CCW B: OK  frames=12 shapes=[1, 1, 1, 10, 10, 10, 10, 10, 10, 10, 10, 10] maxRGBdiff=7 (348ms)
+left drag 1 -> view2 rest: OK  {'t': ['uuu', 'uuu', 'uuu'], 'r': ['lll', 'lll', 'lll'], 'l': ['bbb', 'bbb', 'bbb']}
+left drag 2 -> view1 rest: OK  {'t': ['uuu', 'uuu', 'uuu'], 'r': ['fff', 'fff', 'fff'], 'l': ['lll', 'lll', 'lll']}
+left drag 3 -> view0 rest: OK  {'t': ['uuu', 'uuu', 'uuu'], 'r': ['rrr', 'rrr', 'rrr'], 'l': ['fff', 'fff', 'fff']}
+right drag 1 -> view1: OK
+right drag 2 -> view2: OK
+right drag 3 -> view3: OK
+right drag 4 -> view0: OK
+right drag 5 -> view1: OK
+right drag 6 -> view2: OK
+right drag 7 -> view3: OK
+right drag 8 -> view0: OK
+short horizontal drag keeps view0: OK
+vertical drag keeps view0: OK
+RESULT: ALL OK (0 failures)
